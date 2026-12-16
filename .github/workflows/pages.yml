@@ -13,7 +13,8 @@ concurrency:
 jobs:
   build:
     needs: cad-review
-    runs-on: ubuntu-latest
+    # Match the pinned Playwright and LLVM 18 packages to their supported image.
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
